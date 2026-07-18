@@ -1,0 +1,2 @@
+C:\Users\K0OZz\.gemini\antigravity\scratch\RandomVideoPopup\bin\Release\net10.0-windows\win-x64\publish\RandomVideoPopup.pdb
+C:\Users\K0OZz\.gemini\antigravity\scratch\RandomVideoPopup\bin\Release\net10.0-windows\win-x64\publish\RandomVideoPopup.exe
